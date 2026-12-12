@@ -1,0 +1,216 @@
+[b][size=4]Adds options to skip mage hunt phases, along with modifying their loot drops and health among other things, configurable using [url=https://www.nexusmods.com/saltandsacrifice/mods/40]Mod Options[/url][/size][/b]
+
+[size=4][b]Features[/b][/size]
+[list]
+[*]Skip hunt phases for named, fated, nameless, gauntlet and wandering mages, with optional final-location spawns and reduced starting HP.[/*]
+[*]Tune mage, minion, regular enemy and Hazeburnt HP, damage, poise, loot and movement.[/*]
+[*]Control minion summon counts, warp behavior and warp-in invulnerability.[/*]
+[*]Disable friendly fire and collisions between enemy groups, and make traps ignore them.[/*]
+[*]Scale enemy HP per extra co-op player, or apply global multipliers to selected enemy types.[/*]
+[*]Compensate for skipped phases with bonus loot.[/*]
+[*]All options default to vanilla behavior.[/*]
+[/list]
+
+[b][size=4]Installation instructions[/size][/b]
+[b][url=https://www.nexusmods.com/saltandsacrifice/mods/43]Requires BepInEx: https://www.nexusmods.com/saltandsacrifice/mods/43[/url][/b]
+Extract the zip into the game folder, or place the mod folder in BepInEx/plugins/SaS2MageTweaks/ after BepInEx is installed.
+
+[size=6][b]Options:[/b][/size]
+
+[size=5][b]Hunts[/b][/size]
+[b]SkipNamedMages[/b]
+Skip the hunt phase for named mission mages such as Arzhan Tin and Celus Zend.
+[b]SkipFatedMages[/b]
+Skip the hunt phase for fated mages displayed with a tier number in mission selection.
+[b]SkipNamelessMages[/b]
+Skip the hunt phase for nameless mages found in repeatable hunts that reward nameless tokens.
+[b]SkipGauntletMages[/b]
+Skip the hunt phase for gauntlet mages that immediately start a boss fight.
+[b]SkipWanderingMages[/b]
+Skip the hunt phase for wandering mages encountered while exploring.
+[b]SpawnAtFinalLocation[/b]
+Spawn the primary target mage directly at the arena entrance when skipping a hunt. Otherwise, the mage spawns at the starting zone and walks to the arena naturally.
+[b]ReduceMageHP[/b]
+Reduce the mage's starting health to simulate damage taken during the skipped hunt.
+[b]DisableWarpAndSummonMinions[/b]
+Prevent mages from warping away and summoning minions during their ambush phase.
+[b]DisableWarpAndAggressiveAttack[/b]
+Prevent mages from warping to the player and entering their aggressive attack phase.
+[b]MagesTakeFullDamageDuringWarpIn[/b]
+Allow mages to take full damage while warping in instead of being invulnerable.
+[b]WarpSummonCountMultiplier[/b]
+Adjust the number of minions summoned whenever a mage warps away. A value of zero prevents these summons.
+[b]PhaseSummonCountMultiplier[/b]
+Adjust the number of minions summoned during hunt phases. A value of zero prevents these summons.
+[b]MinionsTakeFullDamageDuringWarpIn[/b]
+Allow minions to take full damage while warping in instead of being invulnerable.
+[b]DropLootRelativeAmount[/b]
+Drop bonus loot to compensate for loot normally obtained during skipped hunt phases.
+[b]DropLootMultiplier[/b]
+Adjust the amount of bonus loot dropped to compensate for skipped hunt phases.
+
+[size=5][b]Mages[/b][/size]
+[b]GlobalMageHpMultiplier[/b]
+Scales the HP of every mage outside the final arena. Stacks with the per-type mage HP multipliers. 1.0 = vanilla.
+[b]GlobalMageHpMultiplierFinalArena[/b]
+Scales the HP of every mage in the final arena phase, when the mage becomes a boss. Stacks with the per-type mage HP multipliers. 1.0 = vanilla.
+[b]NamedMageHpMultiplier[/b]
+Scales the HP of named hunt mages (e.g. Arzhan-Tin, Celus Zend). Stacks with the global mage HP multipliers. 1.0 = vanilla.
+[b]FatedMageHpMultiplier[/b]
+Scales the HP of fated hunt mages (tiered mages shown with a tier number in mission select). Stacks with the global mage HP multipliers. 1.0 = vanilla.
+[b]NamelessMageHpMultiplier[/b]
+Scales the HP of nameless hunt mages (repeatable hunts, reward token_nameless). Stacks with the global mage HP multipliers. 1.0 = vanilla.
+[b]GauntletMageHpMultiplier[/b]
+Scales the HP of gauntlet mages. Stacks with the global mage HP multipliers. 1.0 = vanilla.
+[b]WanderingMageHpMultiplier[/b]
+Scales the HP of wandering/roaming mages outside of hunts. Stacks with the global mage HP multipliers. 1.0 = vanilla.
+[b]MageDamageMultiplier[/b]
+Adjust the damage dealt by mages.
+[b]MagePoiseMultiplier[/b]
+Adjust mage poise, which determines their resistance to being staggered.
+[b]MagePoiseDamageMultiplier[/b]
+Adjust the poise damage dealt by mages.
+[b]MageLootMultiplier[/b]
+Adjust the silver and materials dropped by mages.
+[b]MagesWontHitMages[/b]
+Prevent mages from damaging or becoming aggressive toward other mages.
+[b]MagesWontHitMinions[/b]
+Prevent mages from damaging or becoming aggressive toward minions.
+[b]MagesWontHitHazeburnt[/b]
+Prevent mages from damaging or becoming aggressive toward Hazeburnt monsters.
+[b]MagesWontHitMobs[/b]
+Prevent mages from damaging or becoming aggressive toward regular enemies.
+[b]MageRunSpeedMultiplier[/b]
+Adjust the running speed of mages.
+[b]MageHoverSpeedMultiplier[/b]
+Adjust the hovering speed of mages.
+[b]MageHoverAccelMultiplier[/b]
+Adjust the hovering acceleration of mages.
+
+[size=5][b]Minions[/b][/size]
+[b]MinionHpMultiplier[/b]
+Adjust the health of minions summoned by mages.
+[b]MinionHpMultiplierFinalArena[/b]
+Adjust minion health only while their mage is in the final arena boss phase.
+[b]MinionDamageMultiplier[/b]
+Adjust the damage dealt by minions summoned by mages.
+[b]MinionPoiseMultiplier[/b]
+Adjust minion poise, which determines their resistance to being staggered.
+[b]MinionPoiseDamageMultiplier[/b]
+Adjust the poise damage dealt by minions.
+[b]MinionLootMultiplier[/b]
+Adjust the silver and materials dropped by minions.
+[b]MinionsWontHitMinions[/b]
+Prevent minions from damaging or becoming aggressive toward other minions.
+[b]MinionsWontHitMages[/b]
+Prevent minions from damaging or becoming aggressive toward mages.
+[b]MinionsWontHitHazeburnt[/b]
+Prevent minions from damaging or becoming aggressive toward Hazeburnt monsters.
+[b]MinionsWontHitMobs[/b]
+Prevent minions from damaging or becoming aggressive toward regular enemies.
+[b]MinionRunSpeedMultiplier[/b]
+Adjust the running speed of minions summoned by mages.
+[b]MinionHoverSpeedMultiplier[/b]
+Adjust the hovering speed of minions summoned by mages.
+[b]MinionHoverAccelMultiplier[/b]
+Adjust the hovering acceleration of minions summoned by mages.
+[size=5][b]Regular Enemies[/b][/size]
+[b]RegularEnemyHpMultiplier[/b]
+Adjust the health of regular enemies.
+[b]RegularEnemyDamageMultiplier[/b]
+Adjust the damage dealt by regular enemies.
+[b]RegularEnemyPoiseMultiplier[/b]
+Adjust regular enemy poise, which determines their resistance to being staggered.
+[b]RegularEnemyPoiseDamageMultiplier[/b]
+Adjust the poise damage dealt by regular enemies.
+[b]RegularEnemyLootMultiplier[/b]
+Adjust the silver and materials dropped by regular enemies.
+[b]MobsWontHitMinions[/b]
+Prevent regular enemies from damaging or becoming aggressive toward minions.
+[b]MobsWontHitMages[/b]
+Prevent regular enemies from damaging or becoming aggressive toward mages.
+[b]MobsWontHitHazeburnt[/b]
+Prevent regular enemies from damaging or becoming aggressive toward Hazeburnt monsters.
+[b]RegularEnemyRunSpeedMultiplier[/b]
+Adjust the running speed of regular enemies.
+[b]RegularEnemyHoverSpeedMultiplier[/b]
+Adjust the hovering speed of regular enemies.
+[b]RegularEnemyHoverAccelMultiplier[/b]
+Adjust the hovering acceleration of regular enemies.
+
+[size=5][b]Hazeburnt[/b][/size]
+[b]HazeburntCountMultiplier[/b]
+Adjust the number of Hazeburnt monsters that can be active simultaneously during hunts, invasions, and roaming. A value of zero prevents them from spawning.
+[b]HazeburntHpMultiplier[/b]
+Adjust the health of Hazeburnt monsters.
+[b]HazeburntDamageMultiplier[/b]
+Adjust the damage dealt by Hazeburnt monsters.
+[b]HazeburntPoiseMultiplier[/b]
+Adjust Hazeburnt poise, which determines their resistance to being staggered.
+[b]HazeburntPoiseDamageMultiplier[/b]
+Adjust the poise damage dealt by Hazeburnt monsters.
+[b]HazeburntLootMultiplier[/b]
+Adjust the silver and materials dropped by Hazeburnt monsters.
+[b]HazeburntRunSpeedMultiplier[/b]
+Adjust the running speed of Hazeburnt monsters.
+[b]HazeburntHoverSpeedMultiplier[/b]
+Adjust the hovering speed of Hazeburnt monsters.
+[b]HazeburntHoverAccelMultiplier[/b]
+Adjust the hovering acceleration of Hazeburnt monsters.
+[size=5][b]Enemy HP Scaling[/b][/size]
+[b]EnemyHpScalingPerPlayer[/b]
+Enable additional enemy health scaling based on the number of players in the session.
+[b]HazeburntHpPerPlayer[/b]
+Set the additional health percentage Hazeburnt monsters receive for each extra player.
+[b]RegularEnemyHpPerPlayer[/b]
+Set the additional health percentage regular enemies receive for each extra player.
+[b]MinionHpPerPlayer[/b]
+Set the additional health percentage minions receive for each extra player.
+[b]MageHpPerPlayer[/b]
+Set the additional health percentage mages receive for each extra player.
+[b]BossHpPerPlayer[/b]
+Set the additional health percentage bosses receive for each extra player. This includes final arena mages, gauntlet mages, and map bosses.
+
+[size=5][b]Global Tweaks[/b][/size]
+[b]EnemiesRunSpeedMultiplier[/b]
+Adjust the running speed of all enemy types with their corresponding global settings enabled. Stacks with individual enemy speed multipliers.
+[b]EnemiesHoverSpeedMultiplier[/b]
+Adjust the hovering speed of all enemy types with their corresponding global settings enabled. Stacks with individual enemy speed multipliers.
+[b]EnemiesHoverAccelMultiplier[/b]
+Adjust the hovering acceleration of all enemy types with their corresponding global settings enabled. Stacks with individual enemy acceleration multipliers.
+[b]EnemiesLootMultiplier[/b]
+Adjust the loot dropped by all enemy types with their corresponding global settings enabled. Stacks with individual enemy loot multipliers.
+[b]EnemiesWontHitOtherEnemies[/b]
+Prevent enemies from damaging or becoming aggressive toward other enemies.
+[b]EnemiesTakeFullDamageDuringWarpIn[/b]
+Allow enemies to take full damage while warping in instead of being invulnerable.
+[b]ApplyGlobalTweaksToMages[/b]
+Apply global tweaks to mages.
+[b]ApplyGlobalTweaksToMinions[/b]
+Apply global tweaks to minions.
+[b]ApplyGlobalTweaksToRegularEnemies[/b]
+Apply global tweaks to regular enemies.
+[b]ApplyGlobalTweaksToHazeburnt[/b]
+Apply global tweaks to Hazeburnt monsters.
+
+[size=5][b]Collision[/b][/size]
+[b]TrapsWontHitMages[/b]
+Prevent traps from damaging or triggering aggression in mages.
+[b]TrapsWontHitMinions[/b]
+Prevent traps from damaging or triggering aggression in minions.
+[b]TrapsWontHitRegularEnemies[/b]
+Prevent traps from damaging or triggering aggression in regular enemies.
+[b]TrapsWontHitHazeburnt[/b]
+Prevent traps from damaging or triggering aggression in Hazeburnt monsters.
+[b]MagesWontCollideWithMinions[/b]
+Allow mages and minions to pass through each other instead of pushing each other apart.
+[b]MagesWontCollideWithRegularEnemies[/b]
+Allow mages and regular enemies to pass through each other instead of pushing each other apart.
+[b]MagesWontCollideWithHazeburnt[/b]
+Allow mages and Hazeburnt monsters to pass through each other instead of pushing each other apart.
+[b]MinionsWontCollideWithRegularEnemies[/b]
+Allow minions and regular enemies to pass through each other instead of pushing each other apart.
+[b]MinionsWontCollideWithHazeburnt[/b]
+Allow minions and Hazeburnt monsters to pass through each other instead of pushing each other apart.
+[b]RegularEnemiesWontCollideWithHazeburnt[/b]
+Allow regular enemies and Hazeburnt monsters to pass through each other instead of pushing each other apart.
