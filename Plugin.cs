@@ -116,6 +116,7 @@ public class Plugin : BasePlugin
     internal static ConfigEntry<bool> MinionsWontCollideWithRegularEnemies;
     internal static ConfigEntry<bool> MinionsWontCollideWithHazeburnt;
     internal static ConfigEntry<bool> RegularEnemiesWontCollideWithHazeburnt;
+    internal static ConfigEntry<bool> RegularEnemiesWontCollideWithEachOther;
     internal static ConfigEntry<bool> ApplyGlobalTweaksToMages;
     internal static ConfigEntry<bool> ApplyGlobalTweaksToMinions;
     internal static ConfigEntry<bool> ApplyGlobalTweaksToRegularEnemies;
@@ -258,6 +259,7 @@ public class Plugin : BasePlugin
         MinionsWontCollideWithRegularEnemies = Config.Bind("Collision", "MinionsWontCollideWithRegularEnemies", false, "Minions and regular enemies (mobs) pass through each other instead of pushing each other apart.");
         MinionsWontCollideWithHazeburnt = Config.Bind("Collision", "MinionsWontCollideWithHazeburnt", false, "Minions and hazeburnt monsters pass through each other instead of pushing each other apart.");
         RegularEnemiesWontCollideWithHazeburnt = Config.Bind("Collision", "RegularEnemiesWontCollideWithHazeburnt", false, "Regular enemies (mobs) and hazeburnt monsters pass through each other instead of pushing each other apart.");
+        RegularEnemiesWontCollideWithEachOther = Config.Bind("Collision", "RegularEnemiesWontCollideWithEachOther", false, "Regular enemies (mobs) pass through other regular enemies instead of pushing each other apart.");
 
         var modOptionsType = Type.GetType("SaS2ModOptions.SaS2ModOptions, amione.SaS2ModOptions");
         if (modOptionsType != null)
@@ -435,6 +437,7 @@ public class Plugin : BasePlugin
         SaS2ModOptions.SaS2ModOptions.RegisterConfig(MinionsWontCollideWithRegularEnemies, 	mod, cat, "Minions Won't Collide With Regular Enemies", order += 1);
         SaS2ModOptions.SaS2ModOptions.RegisterConfig(MinionsWontCollideWithHazeburnt, 		mod, cat, "Minions Won't Collide With Hazeburnt", order += 1);
         SaS2ModOptions.SaS2ModOptions.RegisterConfig(RegularEnemiesWontCollideWithHazeburnt, mod, cat, "Regular Enemies Won't Collide With Hazeburnt", order += 1);
+        SaS2ModOptions.SaS2ModOptions.RegisterConfig(RegularEnemiesWontCollideWithEachOther, mod, cat, "Regular Enemies Won't Collide With Each Other", order += 1);
         // ReSharper restore RedundantAssignment
     }
 

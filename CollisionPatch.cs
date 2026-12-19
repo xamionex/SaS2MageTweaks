@@ -50,7 +50,8 @@ internal static class CollisionPatch
     /// The toggles are symmetric: either side of the pair disables the collision for both.
     internal static bool PassThrough(EnemyKind a, EnemyKind b)
     {
-        if (a == EnemyKind.None || b == EnemyKind.None || a == b) return false;
+        if (a == EnemyKind.None || b == EnemyKind.None) return false;
+        if (a == b) return a == EnemyKind.Mob && Plugin.RegularEnemiesWontCollideWithEachOther.Value;
         var lo = a < b ? a : b;
         var hi = a < b ? b : a;
         return lo switch
