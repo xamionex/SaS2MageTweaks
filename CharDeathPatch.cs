@@ -8,7 +8,7 @@ using ProjectMage.particles;
 using ProjectMage.gamestate;
 using LootHero.loot;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [HarmonyPatch]
 public static class CharDeathPatch

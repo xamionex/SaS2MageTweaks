@@ -5,7 +5,7 @@ using System.Reflection.Emit;
 using HarmonyLib;
 using ProjectMage.gamestate.hazeburnt;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [HarmonyPatch]
 internal static class HazeburntPatch

@@ -1,7 +1,7 @@
 using HarmonyLib;
 using ProjectMage.gamestate;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 /// Logs every change of GameSession.activeMission together with the code path that caused it.
 /// This answers from a single play session whether entering a map force-assigns a mission or a selection flow (portal rune match, mission menu, network packet, save restore) set it.

@@ -5,7 +5,7 @@ using ProjectMage.character.ai;
 using ProjectMage.gamestate.arenastate;
 using ProjectMage.Monsters;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [HarmonyPatch]
 internal static class HostilityPatch

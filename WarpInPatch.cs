@@ -3,7 +3,7 @@ using HarmonyLib;
 using ProjectMage.character;
 using ProjectMage.Monsters;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 /// <summary>
 /// Mages and minions are invulnerable while warping in: GameMonster.GetDefense adds 1000 defense

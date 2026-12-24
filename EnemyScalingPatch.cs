@@ -13,7 +13,7 @@ using ProjectMage.hit;
 using ProjectMage.Monsters;
 using ProjectMage.particles;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 /// <summary>
 /// Per-category scaling for HP, damage, poise, poise damage and loot.

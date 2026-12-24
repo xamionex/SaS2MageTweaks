@@ -9,7 +9,7 @@ using ProjectMage.gamestate.arenastate;
 using ProjectMage.gamestate.mage;
 using ProjectMage.map.arena;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [HarmonyPatch]
 public static class MageMgrPatch

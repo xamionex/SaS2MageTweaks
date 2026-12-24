@@ -2,10 +2,10 @@
 
     <PropertyGroup>
         <TargetFramework>net452</TargetFramework>
-        <AssemblyName>amione.SaS2MageTweaks</AssemblyName>
-        <Product>SaS2MageTweaks</Product>
-        <ProductDescription>Configurable tweaks for mage hunts: skip hunt phases, adjust minion spawns, loot drops and health</ProductDescription>
-        <Version>1.4.0</Version>
+        <AssemblyName>amione.SaS2EnemyTweaks</AssemblyName>
+        <Product>SaS2EnemyTweaks</Product>
+        <ProductDescription>Configurable tweaks for enemies and mage hunts: skip hunt phases, adjust spawns, loot drops, health and damage</ProductDescription>
+        <Version>1.5.0</Version>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <LangVersion>latest</LangVersion>
         <RestoreAdditionalProjectSources>

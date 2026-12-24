@@ -4,7 +4,7 @@ using HarmonyLib;
 using ProjectMage.character;
 using ProjectMage.Monsters;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 /// <summary>
 /// Enemy pass-through: configured pairs of enemy types overlap instead of pushing each other apart.

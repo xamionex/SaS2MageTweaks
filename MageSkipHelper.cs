@@ -7,7 +7,7 @@ using ProjectMage.gamestate;
 using ProjectMage.gamestate.arenastate;
 using ProjectMage.gamestate.mage;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 /// Category of a mage, matching the five kinds a player knows: named, fated, nameless, gauntlet and wandering.
 /// The primary target of a hunt gets its hunt type: named, fated or nameless. Gauntlet mages get gauntlet.

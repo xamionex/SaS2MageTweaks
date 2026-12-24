@@ -5,7 +5,7 @@ using ProjectMage;
 using ProjectMage.character;
 using ProjectMage.gamestate.mage;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [HarmonyPatch]
 internal static class MagePatch

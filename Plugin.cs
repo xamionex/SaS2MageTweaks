@@ -11,14 +11,19 @@ using ProjectMage.gamestate.mage;
 using ProjectMage.Monsters;
 using System.Runtime.CompilerServices;
 
-namespace SaS2MageTweaks;
+namespace SaS2EnemyTweaks;
 
 [BepInPlugin(PluginInfo.PluginGuid, PluginInfo.PluginName, PluginInfo.PluginVersion)]
 // ReSharper disable once StringLiteralTypo
 [BepInDependency("amione.SaS2ModOptions", BepInDependency.DependencyFlags.SoftDependency)]
+// The old version of this mod changes the same values, so both together would apply everything twice.
+[BepInIncompatibility(OldGuid)]
 // ReSharper disable once ClassNeverInstantiated.Global
 public class Plugin : BasePlugin
 {
+    /// The mod was called SaS2MageTweaks before 1.5.0.
+    private const string OldGuid = "amione.SaS2MageTweaks";
+
     internal static Plugin Instance;
     internal static MethodInfo GetPathNodeMethod;
     internal static MethodInfo SetPhaseMethod;
@@ -125,9 +130,28 @@ public class Plugin : BasePlugin
     private FileSystemWatcher _configWatcher;
     private Timer _debounceTimer;
 
+    /// Takes over the settings from before the mod was renamed. The old file is kept.
+    private void ImportOldConfig()
+    {
+        var oldPath = Path.Combine(Paths.ConfigPath, OldGuid + ".cfg");
+        if (File.Exists(Config.ConfigFilePath) || !File.Exists(oldPath)) return;
+
+        try
+        {
+            File.Copy(oldPath, Config.ConfigFilePath);
+            Config.Reload();
+            Log.LogInfo($"Imported the settings of {OldGuid}.");
+        }
+        catch (Exception ex)
+        {
+            Log.LogError($"Could not import the settings of {OldGuid}: {ex}");
+        }
+    }
+
     public override void Load()
     {
         Instance = this;
+        ImportOldConfig();
 
         // Hunts
         SkipNamedMages          = Config.Bind("Hunts", "SkipNamedMages",          false,  "Skip hunt phases for named hunt mages (e.g. Arzhan-Tin, Celus Zend).");
@@ -325,7 +349,7 @@ public class Plugin : BasePlugin
     {
         // ReSharper disable RedundantAssignment
         var order = 0;
-        const string mod = "Mage Tweaks";
+        const string mod = "Enemy Tweaks";
         string cat;
 
         // Hunts
